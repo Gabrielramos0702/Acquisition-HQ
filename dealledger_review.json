@@ -1,29 +1,11 @@
 {
   "source": "DealLedger CC0 public broker-direct listings",
   "source_url": "https://raw.githubusercontent.com/jeffsosville/dealledger/main/data/public/listings.csv",
-  "generated_at_utc": "2026-12-07T15:54:01+00:00",
+  "generated_at_utc": "2026-12-14T16:26:13+00:00",
   "status": "REVIEW_ONLY_NOT_PUBLISHED",
   "note": "City shortlist is approximate; operating age is unknown. Do not auto-add to listings.json.",
-  "count": 64,
+  "count": 52,
   "leads": [
-    {
-      "id": "dealledger-b96ef091c509916d",
-      "name": "Professional Networking Franchise Opportunity | $35, 000",
-      "price": 35000.0,
-      "years": null,
-      "industry": "other",
-      "location": "AUSTIN, TX",
-      "cash": null,
-      "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-221951885/",
-      "dealledger_url": "https://dealledger.org/listing/1146205253",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
     {
       "id": "dealledger-spec:ac18f3e426cea5f9",
       "name": "Mission Foods Route - Austin, TX",
@@ -34,7 +16,7 @@
       "cash": 60812.0,
       "link": "https://www.routesforsale.net/mission-foods-route-for-sale-austin-texas.html",
       "dealledger_url": "https://dealledger.org/listing/903108954",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -52,7 +34,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-192450384/",
       "dealledger_url": "https://dealledger.org/listing/1030132393",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -70,7 +52,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-209456048/",
       "dealledger_url": "https://dealledger.org/listing/950158702",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -88,7 +70,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-209595155/",
       "dealledger_url": "https://dealledger.org/listing/1007351374",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -106,7 +88,7 @@
       "cash": 40728.0,
       "link": "https://www.routesforsale.net/campbells-snacks-route-austin-tx.html",
       "dealledger_url": "https://dealledger.org/listing/1068012946",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -124,7 +106,7 @@
       "cash": 114685.0,
       "link": "https://tntmergers.com/listing/event-service-company-with-repeat-clients/",
       "dealledger_url": "https://dealledger.org/listing/1032994976",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -142,7 +124,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-221061123/",
       "dealledger_url": "https://dealledger.org/listing/1006209540",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -160,7 +142,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-209358534/",
       "dealledger_url": "https://dealledger.org/listing/1055372998",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -178,7 +160,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-220176745/",
       "dealledger_url": "https://dealledger.org/listing/1152007763",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -188,15 +170,15 @@
     },
     {
       "id": "dealledger-92ceb6f9e187a934",
-      "name": "Austin, TX",
+      "name": "Chiropractic Practice – Austin, TX",
       "price": 400000.0,
       "years": null,
-      "industry": "technology",
+      "industry": "healthcare",
       "location": "Austin, TX",
-      "cash": null,
+      "cash": 287000.0,
       "link": "https://progressivepracticesales.com/austin-texas/",
       "dealledger_url": "https://dealledger.org/listing/957233187",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -214,79 +196,7 @@
       "cash": 40000.0,
       "link": "https://tylasvg.com/listing/established-premium-cat-boarding-grooming-business-north-austin/",
       "dealledger_url": "https://dealledger.org/listing/909223122",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-463904f392bce71e",
-      "name": "Gas Station 1Hr from Austin,TX",
-      "price": 700000.0,
-      "years": null,
-      "industry": "other",
-      "location": "Austin, TX",
-      "cash": null,
-      "link": "https://www.reputedbrokerage.com/property/gas-station-1hr-from-austintx/",
-      "dealledger_url": "https://dealledger.org/listing/935602057",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-33524cbe4dccf949",
-      "name": "Law Firm M & A",
-      "price": 800000.0,
-      "years": null,
-      "industry": "other",
-      "location": "Austin, TX",
-      "cash": null,
-      "link": "https://griggsbusinessbrokers.com/featured-listings",
-      "dealledger_url": "https://dealledger.org/listing/1017571365",
-      "last_seen": "2026-11-01",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-9f4033d4c586668c",
-      "name": "$840,000 Revenue Austin (Northwest), Texas Tax and Accounting Practice",
-      "price": 840000.0,
-      "years": null,
-      "industry": "technology",
-      "location": "Austin, TX",
-      "cash": null,
-      "link": "https://acctsales.com/listing/840000-revenue-austin-northwest-texas-tax-and-accounting-practice/",
-      "dealledger_url": "https://dealledger.org/listing/1023326897",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-c384308fc5578a83",
-      "name": "Valuation Is a Moving Target",
-      "price": 900000.0,
-      "years": null,
-      "industry": "other",
-      "location": "Austin, TX",
-      "cash": null,
-      "link": "https://www.rpmshopsales.com/valuation-is-a-moving-target/",
-      "dealledger_url": "https://dealledger.org/listing/1060346861",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -304,7 +214,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-206121408/",
       "dealledger_url": "https://dealledger.org/listing/1127220463",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -313,52 +223,16 @@
       ]
     },
     {
-      "id": "dealledger-spec:d8896f1575b57007",
-      "name": "567 - SBA Pre-Approved Established Pool Construction Company",
-      "price": 1400000.0,
+      "id": "dealledger-spec:00812611225492b6",
+      "name": "14 FedEx Ground Routes - Austin, TX",
+      "price": 1325000.0,
       "years": null,
-      "industry": "pool_service",
+      "industry": "delivery_route",
       "location": "Austin, TX",
-      "cash": null,
-      "link": "https://vrsanantonio.com/listing/567-sba-pre-approved-established-pool-construction-company/",
-      "dealledger_url": "https://dealledger.org/listing/1044334548",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-5ff3327db4346b2a",
-      "name": "Allstate Agency Opportunity in the Texas Hill Country Near Austin",
-      "price": 1550693.0,
-      "years": null,
-      "industry": "other",
-      "location": "Austin, TX",
-      "cash": null,
-      "link": "https://agencyforsale.com/listings/e64d1d58-e494-4c2d-ba50-55c89b2de415",
-      "dealledger_url": "https://dealledger.org/listing/910316651",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-add252b583d601e6",
-      "name": "Multiple Provider Internal Medicine Practice",
-      "price": 1600000.0,
-      "years": null,
-      "industry": "other",
-      "location": "Austin, TX",
-      "cash": 520000.0,
-      "link": "https://tinsleymedicalpracticebrokers.com/practice/multiple-provider-internal-medicine-practice-for-sale-in-san-antonio/",
-      "dealledger_url": "https://dealledger.org/listing/997530508",
-      "last_seen": "2026-11-16",
+      "cash": 466430.0,
+      "link": "https://fxgcorp.com/r/G14",
+      "dealledger_url": "https://dealledger.org/listing/1141807788",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -376,7 +250,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-187070286-sale/",
       "dealledger_url": "https://dealledger.org/listing/1003528601",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -394,7 +268,7 @@
       "cash": null,
       "link": "https://www.fmconsulting.net/gymsforsale/ads/independent-personal-training-gym-cedar-park-tx/",
       "dealledger_url": "https://dealledger.org/listing/961768369",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -412,7 +286,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-225744448/",
       "dealledger_url": "https://dealledger.org/listing/946900059",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -430,7 +304,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-221795530/",
       "dealledger_url": "https://dealledger.org/listing/929253223",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -448,7 +322,25 @@
       "cash": 88722.0,
       "link": "https://www.wesellrestaurants.com/restaurant-for-sale/cedar-park-bar-business-for-sale-with-patio-seating/32855",
       "dealledger_url": "https://dealledger.org/listing/944106255",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
+      "review_status": "NEEDS_REVIEW",
+      "review_reasons": [
+        "Business operating age not supplied",
+        "Distance from downtown Austin not verified",
+        "Broker claims and listing availability not independently verified"
+      ]
+    },
+    {
+      "id": "dealledger-00b3a96007914627",
+      "name": "High Income Sports Bar Prime Location",
+      "price": 395000.0,
+      "years": null,
+      "industry": "restaurant",
+      "location": "Cedar Park, TX",
+      "cash": 216000.0,
+      "link": "https://7cint.com/buying/details?name=High%20Income%20Sports%20Bar%20Prime%20Location",
+      "dealledger_url": "https://dealledger.org/listing/1026285233",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -466,7 +358,7 @@
       "cash": null,
       "link": "https://www.wesellrestaurants.com/restaurant-for-sale/pizza-franchise-for-sale-in-georgetown-tx-fully-equipped/38857",
       "dealledger_url": "https://dealledger.org/listing/1029636888",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -484,7 +376,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-208630298/",
       "dealledger_url": "https://dealledger.org/listing/1168010957",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -497,12 +389,12 @@
       "name": "Lockhart Car Care Lube for Sale - Lockhart, TX",
       "price": 1500000.0,
       "years": null,
-      "industry": "other",
+      "industry": "car_wash",
       "location": "Lockhart, TX",
       "cash": null,
       "link": "https://carwashtraders.com/carwash/tx/lube/lockhart-car-care-lube-for-sale-lockhart-tx/",
       "dealledger_url": "https://dealledger.org/listing/972897496",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -511,16 +403,16 @@
       ]
     },
     {
-      "id": "dealledger-ff7b9057aa7c25fb",
-      "name": "Footprints Floors Franchise for sale in Round Rock, Texas",
-      "price": 200000.0,
+      "id": "dealledger-9f8bc7415a2823fc",
+      "name": "Auto Collision & Mechanical Repair – 35 Years Established",
+      "price": 474000.0,
       "years": null,
-      "industry": "other",
-      "location": "Round Rock, TX",
+      "industry": "automotive",
+      "location": "Pflugerville, TX",
       "cash": null,
-      "link": "https://franchiseflippers.com/listing/47384AB7/footprints-floors-franchise-for-sale-in-round-rock-texas/",
-      "dealledger_url": "https://dealledger.org/listing/1166678468",
-      "last_seen": "2026-11-05",
+      "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-227718793/",
+      "dealledger_url": "https://dealledger.org/listing/940082316",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -538,25 +430,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-221724209/",
       "dealledger_url": "https://dealledger.org/listing/1105184783",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-d7407f3c9bbce695",
-      "name": "Established Restoration Franchise in Growing Texas Market",
-      "price": 295000.0,
-      "years": null,
-      "industry": "plumbing",
-      "location": "Round Rock, TX",
-      "cash": 40000.0,
-      "link": "https://tylasvg.com/listing/established-restoration-franchise-in-growing-texas-market/",
-      "dealledger_url": "https://dealledger.org/listing/967448966",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -567,50 +441,14 @@
     {
       "id": "dealledger-spec:ffac244c1f5e5515",
       "name": "Own Two Austin TX Franchises for sale Restaurants w/$2 Million Sales",
-      "price": 645000.0,
+      "price": 595000.0,
       "years": null,
       "industry": "restaurant",
       "location": "Round Rock, TX",
       "cash": 197450.0,
       "link": "https://www.wesellrestaurants.com/restaurant-for-sale/own-two-austin-tx-franchises-for-sale-restaurants-w2-million-sales/41990",
       "dealledger_url": "https://dealledger.org/listing/1049973730",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-d20cd212645d2413",
-      "name": "Franchise for sale in Round Rock, Texas",
-      "price": 650000.0,
-      "years": null,
-      "industry": "retail",
-      "location": "Round Rock, TX",
-      "cash": null,
-      "link": "https://franchiseflippers.com/listing/3BF9D680/hiit-boutique-fitness-franchise-for-sale-in-round-rock-texas/",
-      "dealledger_url": "https://dealledger.org/listing/979313435",
-      "last_seen": "2026-11-05",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-1d8c96f0d2c7d928",
-      "name": "TGA Premier Sports Franchise for sale in San Antonio, Texas",
-      "price": 39000.0,
-      "years": null,
-      "industry": "other",
-      "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://franchiseflippers.com/listing/520455/tga-premier-sports-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/1075101106",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -628,7 +466,7 @@
       "cash": null,
       "link": "https://atmbrokerage.com/atm-route-for-sale/san-antonio-tx-6-atm-route-45k/",
       "dealledger_url": "https://dealledger.org/listing/1131742142",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -646,25 +484,7 @@
       "cash": 87047.0,
       "link": "https://www.wesellrestaurants.com/restaurant-for-sale/profitable-food-truck-for-sale-with-119000-in-owner-earnings/26253",
       "dealledger_url": "https://dealledger.org/listing/1104521931",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-6cd4b73a8d89b6cb",
-      "name": "Burn Boot Camp Franchise for sale in San Antonio, Texas",
-      "price": 135000.0,
-      "years": null,
-      "industry": "other",
-      "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://franchiseflippers.com/listing/431644/burn-boot-camp-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/1042113307",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -691,42 +511,6 @@
       ]
     },
     {
-      "id": "dealledger-spec:624a48630322c9bc",
-      "name": "Veteran Owned Baseball Softball Gloves",
-      "price": 175000.0,
-      "years": null,
-      "industry": "retail",
-      "location": "San Antonio, TX",
-      "cash": 86500.0,
-      "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/veteran-owned-baseball-softball-gloves-59972/",
-      "dealledger_url": "https://dealledger.org/listing/979018955",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-c6b3263267879f51",
-      "name": "The Maids Franchise for sale in San Antonio, Texas",
-      "price": 189000.0,
-      "years": null,
-      "industry": "cleaning",
-      "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://franchiseflippers.com/listing/323206/the-maids-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/1123212279",
-      "last_seen": "2026-11-05",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
       "id": "dealledger-a234dcc98f1275e1",
       "name": "Donut Franchise for Sale in San Antonio, Texas. Has Drive-thru",
       "price": 200000.0,
@@ -736,7 +520,7 @@
       "cash": null,
       "link": "https://eatsbroker.com/listing/donut-franchise-for-sale-in-san-antonio-texas-has-drive-thru/",
       "dealledger_url": "https://dealledger.org/listing/1117883537",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -754,7 +538,7 @@
       "cash": null,
       "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/well-established-tree-removal-trimming-59015/",
       "dealledger_url": "https://dealledger.org/listing/1016242677",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -790,7 +574,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-219737469/",
       "dealledger_url": "https://dealledger.org/listing/1075276161",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -808,25 +592,7 @@
       "cash": 83304.0,
       "link": "https://www.routesforsale.net/campbells-snacks-route-san-antonio-tx.html",
       "dealledger_url": "https://dealledger.org/listing/945547039",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-178d44847f6d2b12",
-      "name": "Mosquito Shield Franchise for sale in San Antonio, Texas",
-      "price": 325000.0,
-      "years": null,
-      "industry": "other",
-      "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://franchiseflippers.com/listing/591301/mosquito-shield-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/939773819",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -844,7 +610,7 @@
       "cash": 273600.0,
       "link": "https://pgpadvisory.com/listing/profitable-local-bar-with-multiple-income-streams-motivated-seller/",
       "dealledger_url": "https://dealledger.org/listing/1159035165",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -853,34 +619,16 @@
       ]
     },
     {
-      "id": "dealledger-fea98ec35b5b40bc",
-      "name": "Increase the Value of Your Business: 5 Levers to Pull Before You Sell",
-      "price": 400000.0,
+      "id": "dealledger-d46f2802a4649be9",
+      "name": "San Antonio Metro, TX - 40+ Year GP, 4 Ops, Building Available",
+      "price": 461527.0,
       "years": null,
-      "industry": "other",
-      "location": "San Antonio, TX",
-      "cash": 1125.0,
-      "link": "https://vrsanantonio.com/increase-the-value-of-your-business/",
-      "dealledger_url": "https://dealledger.org/listing/1032626284",
-      "last_seen": "2026-10-09",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-1717aa0259f36060",
-      "name": "That 1 Painter Franchise for sale in San Antonio, Texas",
-      "price": 499500.0,
-      "years": null,
-      "industry": "other",
+      "industry": "automotive",
       "location": "San Antonio, TX",
       "cash": null,
-      "link": "https://franchiseflippers.com/listing/658569/that-1-painter-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/983443749",
-      "last_seen": "2026-11-05",
+      "link": "https://fryepracticesales.com/listings/nw-san-antonio-tx-40-year-gp-4-ops-building-available/",
+      "dealledger_url": "https://dealledger.org/listing/909331995",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -889,16 +637,34 @@
       ]
     },
     {
-      "id": "dealledger-73712cc703b98c18",
-      "name": "Pet Butler Franchise for sale in San Antonio, Texas",
+      "id": "dealledger-e4fd963bc6a82112",
+      "name": "2 Revenue Streams, Absentee Run | Junk Franchise",
+      "price": 495000.0,
+      "years": null,
+      "industry": "technology",
+      "location": "San Antonio, TX",
+      "cash": 160000.0,
+      "link": "https://companysellers.com/businesses-for-sale/7045/",
+      "dealledger_url": "https://dealledger.org/listing/968185786",
+      "last_seen": "2026-12-14",
+      "review_status": "NEEDS_REVIEW",
+      "review_reasons": [
+        "Business operating age not supplied",
+        "Distance from downtown Austin not verified",
+        "Broker claims and listing availability not independently verified"
+      ]
+    },
+    {
+      "id": "dealledger-7de9a75c42ae4c8b",
+      "name": "Questions to Ask When Buying a Veterinary Practice That the Financials Will Never Answer",
       "price": 500000.0,
       "years": null,
       "industry": "other",
       "location": "San Antonio, TX",
       "cash": null,
-      "link": "https://franchiseflippers.com/listing/8522B072/pet-butler-franchise-for-sale-in-san-antonio-texas/",
-      "dealledger_url": "https://dealledger.org/listing/1066812686",
-      "last_seen": "2026-11-05",
+      "link": "https://vetsalesconsulting.com/questions-to-ask-when-buying-a-veterinary-practice-that-the-financials-will-never-answer/",
+      "dealledger_url": "https://dealledger.org/listing/966072137",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -916,7 +682,7 @@
       "cash": 191900.0,
       "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/physical-therapy-aquatic-rehab-59215/",
       "dealledger_url": "https://dealledger.org/listing/1121183105",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -934,25 +700,7 @@
       "cash": null,
       "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/high-tech-entertainment-vr-rcaxes-58635/",
       "dealledger_url": "https://dealledger.org/listing/1089886127",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-e4fd963bc6a82112",
-      "name": "2 Revenue Streams, Absentee Run | Junk Franchise",
-      "price": 708000.0,
-      "years": null,
-      "industry": "technology",
-      "location": "San Antonio, TX",
-      "cash": 160000.0,
-      "link": "https://companysellers.com/businesses-for-sale/7045/",
-      "dealledger_url": "https://dealledger.org/listing/968185786",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -970,7 +718,25 @@
       "cash": 233700.0,
       "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/tire-company-auto-repair-60088/",
       "dealledger_url": "https://dealledger.org/listing/919525092",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
+      "review_status": "NEEDS_REVIEW",
+      "review_reasons": [
+        "Business operating age not supplied",
+        "Distance from downtown Austin not verified",
+        "Broker claims and listing availability not independently verified"
+      ]
+    },
+    {
+      "id": "dealledger-spec:acef8593de69a318",
+      "name": "10 FedEx Ground Routes - San Antonio, TX",
+      "price": 950000.0,
+      "years": null,
+      "industry": "delivery_route",
+      "location": "San Antonio, TX",
+      "cash": 270338.0,
+      "link": "https://fxgcorp.com/r/G54",
+      "dealledger_url": "https://dealledger.org/listing/947945192",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -988,7 +754,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-187071405/",
       "dealledger_url": "https://dealledger.org/listing/921585891",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -997,16 +763,16 @@
       ]
     },
     {
-      "id": "dealledger-spec:2a3db6fc45544e94",
-      "name": "534 - Established Fence Company",
-      "price": 1100000.0,
+      "id": "dealledger-spec:11dad138058ea77c",
+      "name": "11 FedEx Ground Routes - San Antonio, TX",
+      "price": 1150000.0,
       "years": null,
-      "industry": "construction",
+      "industry": "delivery_route",
       "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://vrsanantonio.com/listing/534-established-fence-company/",
-      "dealledger_url": "https://dealledger.org/listing/1147398577",
-      "last_seen": "2026-11-16",
+      "cash": 356129.0,
+      "link": "https://fxgcorp.com/r/G87",
+      "dealledger_url": "https://dealledger.org/listing/1140964015",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1017,14 +783,32 @@
     {
       "id": "dealledger-14781b2f38d1ca4f",
       "name": "Auto Service Business South Of San Antonio Texas",
-      "price": 1500000.0,
+      "price": 1395000.0,
       "years": null,
-      "industry": "automotive",
+      "industry": "other",
       "location": "San Antonio, TX",
       "cash": 200000.0,
       "link": "https://www.biz-match.com/listings/auto-service-business-south-of-san-antonio-texas",
       "dealledger_url": "https://dealledger.org/listing/997316387",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
+      "review_status": "NEEDS_REVIEW",
+      "review_reasons": [
+        "Business operating age not supplied",
+        "Distance from downtown Austin not verified",
+        "Broker claims and listing availability not independently verified"
+      ]
+    },
+    {
+      "id": "dealledger-spec:ec20acbcf72fc0f4",
+      "name": "591 - Established Home Improvement Business",
+      "price": 1500000.0,
+      "years": null,
+      "industry": "construction",
+      "location": "San Antonio, TX",
+      "cash": null,
+      "link": "https://vrsanantonio.com/listing/591-established-home-improvement-business/",
+      "dealledger_url": "https://dealledger.org/listing/947393367",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1037,30 +821,12 @@
       "name": "NDS Self-Serve Car Wash Portfolio for Sale - San Antonio, TX",
       "price": 1700000.0,
       "years": null,
-      "industry": "automotive",
+      "industry": "car_wash",
       "location": "San Antonio, TX",
       "cash": null,
       "link": "https://carwashtraders.com/carwash/tx/self-service/nds-self-serve-car-wash-portfolio-for-sale-san-antonio-tx/",
       "dealledger_url": "https://dealledger.org/listing/960027362",
-      "last_seen": "2026-11-16",
-      "review_status": "NEEDS_REVIEW",
-      "review_reasons": [
-        "Business operating age not supplied",
-        "Distance from downtown Austin not verified",
-        "Broker claims and listing availability not independently verified"
-      ]
-    },
-    {
-      "id": "dealledger-spec:3c72a1e09058e075",
-      "name": "562 - Established Full-Service HVAC Company",
-      "price": 1700000.0,
-      "years": null,
-      "industry": "hvac",
-      "location": "San Antonio, TX",
-      "cash": null,
-      "link": "https://vrsanantonio.com/listing/562-established-full-service-hvac-company-30-years-fast-growing/",
-      "dealledger_url": "https://dealledger.org/listing/1145196250",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1078,7 +844,7 @@
       "cash": 572400.0,
       "link": "https://www.sunbeltnetwork.com/san-antonio-tx/buy-a-business/listings/listing-details/email-marketing-lead-generation-business-60018/",
       "dealledger_url": "https://dealledger.org/listing/1149815541",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1096,7 +862,7 @@
       "cash": 81000.0,
       "link": "https://carwashtraders.com/carwash/tx/full-service-and-lube/wash-me-car-salon-full-service-wash-lube-san-antonio-tx/",
       "dealledger_url": "https://dealledger.org/listing/1038399527",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-11",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1114,7 +880,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-222158778/",
       "dealledger_url": "https://dealledger.org/listing/1025615956",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1132,7 +898,25 @@
       "cash": 14120.0,
       "link": "https://www.wesellrestaurants.com/restaurant-for-sale/texas-restaurant-for-sale-in-san-marcos-is-fully-equipped/42891",
       "dealledger_url": "https://dealledger.org/listing/1145315755",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
+      "review_status": "NEEDS_REVIEW",
+      "review_reasons": [
+        "Business operating age not supplied",
+        "Distance from downtown Austin not verified",
+        "Broker claims and listing availability not independently verified"
+      ]
+    },
+    {
+      "id": "dealledger-5d66402e5e30279a",
+      "name": "$35K Monthly Net Profit",
+      "price": 500000.0,
+      "years": null,
+      "industry": "other",
+      "location": "Seguin, TX",
+      "cash": 420000.0,
+      "link": "https://7cint.com/buying/details?name=%2435K%20Monthly%20Net%20Profit",
+      "dealledger_url": "https://dealledger.org/listing/1126941707",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
@@ -1150,7 +934,7 @@
       "cash": null,
       "link": "https://www.crebbgroup.com/opportunities/business-brokerage-listings/expb-203090305/",
       "dealledger_url": "https://dealledger.org/listing/983990763",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
       "review_status": "NEEDS_REVIEW",
       "review_reasons": [
         "Business operating age not supplied",
